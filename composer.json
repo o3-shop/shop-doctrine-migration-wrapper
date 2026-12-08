@@ -20,7 +20,7 @@
     "php": "^7.4 || ^8.0",
     "doctrine/migrations": "^2.3.2",
     "composer/package-versions-deprecated": "^1",
-    "o3-shop/shop-facts": "^1.0.0",
+    "o3-shop/shop-facts": "^v2.0.0-beta1",
     "symfony/console": "*"
   },
   "require-dev": {
@@ -28,7 +28,7 @@
     "mikey179/vfsstream": "~1.6.8",
     "symfony/filesystem": "^4.4.17",
     "symfony/yaml": "~3.4 || ~4.0",
-    "o3-shop/shop-ce": "^1.0.0",
+    "o3-shop/shop-ce": "^v2.0.0-beta1",
     "ext-pdo": "*"
   },
   "autoload": {
